@@ -1,0 +1,117 @@
+{
+  "ubuntu": {
+    "versions": {
+      "noble": {
+        "architectures": ["amd64", "arm64", "armhf", "ppc64el", "s390x", "riscv64"]
+      },
+      "jammy": {
+        "architectures": ["amd64", "arm64", "armhf", "ppc64el", "s390x"]
+      },
+      "focal": {
+        "architectures": ["amd64", "arm64", "armhf", "ppc64el", "s390x"]
+      }
+    },
+    "arch_map": {
+      "amd64": "amd64",
+      "arm64": "arm64v8",
+      "armhf": "arm32v7",
+      "ppc64el": "ppc64le",
+      "s390x": "s390x",
+      "riscv64": "riscv64"
+    }
+  },
+  "debian": {
+    "versions": {
+      "bookworm": {
+        "architectures": ["amd64", "arm64", "armhf", "mips64le", "ppc64el", "s390x"]
+      },
+      "bullseye": {
+        "architectures": ["amd64", "arm64", "armhf", "mips64le", "ppc64el", "s390x"]
+      }
+    },
+    "arch_map": {
+      "amd64": "amd64",
+      "arm64": "arm64v8",
+      "armhf": "arm32v7",
+      "mips64le": "mips64le",
+      "ppc64el": "ppc64le",
+      "s390x": "s390x"
+    }
+  },
+  "alpine": {
+    "versions": {
+      "3.20": {
+        "architectures": ["amd64", "arm64", "armhf", "i386", "ppc64le", "s390x", "riscv64"]
+      },
+      "3.19": {
+        "architectures": ["amd64", "arm64", "armhf", "i386", "ppc64le", "s390x"]
+      }
+    },
+    "arch_map": {
+      "amd64": "amd64",
+      "arm64": "arm64v8",
+      "armhf": "arm32v7",
+      "i386": "i386",
+      "ppc64le": "ppc64le",
+      "s390x": "s390x",
+      "riscv64": "riscv64"
+    }
+  },
+  "fedora": {
+    "versions": {
+      "41": {
+        "architectures": ["amd64", "arm64", "ppc64le", "s390x"]
+      },
+      "40": {
+        "architectures": ["amd64", "arm64", "ppc64le", "s390x"]
+      }
+    },
+    "arch_map": {
+      "amd64": "amd64",
+      "arm64": "arm64v8",
+      "ppc64le": "ppc64le",
+      "s390x": "s390x"
+    }
+  },
+  "archlinux": {
+    "versions": {
+      "base": {
+        "architectures": ["amd64"]
+      },
+      "base-devel": {
+        "architectures": ["amd64"]
+      }
+    },
+    "arch_map": {
+      "amd64": "amd64"
+    }
+  },
+  "centos": {
+    "versions": {
+      "stream9": {
+        "architectures": ["amd64", "arm64", "ppc64le", "s390x"]
+      }
+    },
+    "arch_map": {
+      "amd64": "amd64",
+      "arm64": "arm64v8",
+      "ppc64le": "ppc64le",
+      "s390x": "s390x"
+    }
+  },
+  "voidlinux": {
+    "versions": {
+      "glibc": {
+        "architectures": ["amd64", "arm64", "armhf"]
+      },
+      "musl": {
+        "architectures": ["amd64", "arm64", "armhf"]
+      }
+    },
+    "arch_map": {
+      "amd64": "amd64",
+      "arm64": "arm64v8",
+      "armhf": "arm32v7"
+    }
+  }
+}
