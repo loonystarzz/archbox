@@ -261,7 +261,3 @@ sudo make uninstall
 # Or if using install script:
 sudo /opt/archbox/uninstall.sh
 ```
-
-## License
-
-This project is provided as-is for educational and development purposes.
